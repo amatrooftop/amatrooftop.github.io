@@ -45,6 +45,7 @@
   <a href="#vinos" data-t="vinos">Vinos</a>
   <a href="#piqueos-noche" data-t="piqueos-noche">Piqueos Noche</a>
   <a href="#cocteles" data-t="cocteles">Cócteles</a>
+  <a href="#bebidas" data-t="bebidas">Bebidas</a>
 </div></nav>
 <main>
   <section id="s-inicio">
@@ -54,6 +55,7 @@
     <a href="#vinos" data-t="vinos">Vinos y Espumantes</a>
     <a href="#piqueos-noche" data-t="piqueos-noche">Piqueos Noche</a>
     <a href="#cocteles" data-t="cocteles">Cócteles</a>
+    <a href="#bebidas" data-t="bebidas">Bebidas</a>
   </section>
   <section id="s-nikkei">
     <img src="nikkei/pagina1.jpg" alt="Barra Nikkei: premium, sashimis, tiraditos, nigiris y tacos">
@@ -73,10 +75,14 @@
     <img src="cocteles/pagina1.jpg" alt="Cócteles de autor">
     <img src="cocteles/pagina2.jpg" alt="Cócteles clásicos">
   </section>
+  <section id="s-bebidas">
+    <img src="bebidas/pagina1.jpg" alt="Bebidas: aguas, gaseosas y whisky">
+    <img src="bebidas/pagina2.jpg" alt="Bebidas: tequila, vodka y más licores">
+  </section>
 </main>
 <footer>AMAT · LIMA</footer>
 <script>
-  var ids=["inicio","nikkei","fondos","piqueos-noche","vinos","cocteles"];
+  var ids=["inicio","nikkei","fondos","piqueos-noche","vinos","cocteles","bebidas"];
   function show(){
     var h=(location.hash||"").slice(1); if(ids.indexOf(h)<0) h="inicio";
     ids.forEach(function(i){
